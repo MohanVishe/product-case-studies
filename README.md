@@ -57,16 +57,16 @@ uv run python build_pdfs.py                              # rebuild both PDFs fro
 
 **Run 2** (2026-09-26, [`results-run2/`](cheaper-per-token/experiment/results-run2/summary.md)).
 A second run with every tool parameter documented, the router at temperature 0 wired in front of
-the agent, Ollama's own timings in every span, and graders frozen before the run; same two
+the agent, Ollama's own timings in every span, and graders frozen before the run. Same two
 models, 24 tasks and 5 seeds. The 3B's success rate rose from 20% to **40.8%** (95% CI 27–55%)
 against **68.3%** (52–83%) for the 7B, and the orchestrator break-even fell from 4.10× to
 **1.47×** (95% CI 1.01–2.16×). It still exceeds the router's **1.09×** (1.02–1.21×), and the whole
 pipeline, router included, breaks even at 1.47× (1.02–2.16×). Better tool docs shrank the
-small model's penalty; the ordering of the two nodes held. The ~2 s per-call overhead of run 1
+small model's penalty, and the ordering of the two nodes held. The ~2 s per-call overhead of run 1
 measured 0.03 s with `127.0.0.1`. Run 1's numbers above are unchanged, and the article covers both
 runs; [details and limitations](cheaper-per-token/experiment/README.md#run-2-2026-09-26).
 
-Re-running the experiment itself needs [Ollama](https://ollama.com) and two free local models; the
+Re-running the experiment itself needs [Ollama](https://ollama.com) and two free local models. The
 [experiment README](cheaper-per-token/experiment/README.md) has the commands, the exact setup of the
 published run (Ollama version, model digests, quantisation, GPU), and its limitations. No API keys,
 no cost.
@@ -93,7 +93,7 @@ precise number wins the argument regardless of which one matters more.
 
 Both pieces make one argument from two directions. **The price per token is the easiest number to
 read and the least useful one to decide on.** The first shows it quantitatively for agents, with a
-method and an experiment; the second shows it as a product decision, where accuracy gates before
+method and an experiment. The second shows it as a product decision, where accuracy gates before
 cost is considered. In both, the thing that settles the question is an evaluation you ran on your
 own system.
 

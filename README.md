@@ -8,6 +8,8 @@ includes the code to reproduce it.
 
 I build AI agents and the evaluation systems that decide how they're configured.
 
+**Project page:** [mohanvishe.vercel.app/projects/product-case-studies](https://mohanvishe.vercel.app/projects/product-case-studies) · more projects at [mohanvishe.vercel.app](https://mohanvishe.vercel.app)
+
 ---
 
 ## 1. [Cheaper per token, more expensive per task](cheaper-per-token/article.md)
